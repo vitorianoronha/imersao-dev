@@ -1,0 +1,452 @@
+[
+  {
+    "nome": "JavaScript",
+    "descrição": "Linguagem de programação amplamente utilizada para desenvolvimento web.",
+    "data_criação": "1995",
+    "link": "https://developer.mozilla.org/pt-BR/docs/Web/JavaScript"
+  },
+  {
+    "nome": "Python",
+    "descrição": "O Python é a linguagem da ciência de dados e IA.",
+    "data_criação": "1991",
+    "link": "https://www.python.org/doc/"
+  },
+  {
+    "nome": "Java",
+    "descrição": "Linguagem de programação orientada a objetos, popular para aplicações empresariais e Android.",
+    "data_criação": "1995",
+    "link": "https://docs.oracle.com/en/java/"
+  },
+  {
+    "nome": "C++",
+    "descrição": "Linguagem de programação de propósito geral, conhecida por seu desempenho em sistemas e jogos.",
+    "data_criação": "1985",
+    "link": "https://isocpp.org/documentation"
+  },
+  {
+    "nome": "Ruby",
+    "descrição": "Linguagem de programação dinâmica e de código aberto com foco na simplicidade e produtividade.",
+    "data_criação": "1995",
+    "link": "https://www.ruby-lang.org/pt/documentation/"
+  },
+  {
+    "nome": "C#",
+    "descrição": "Linguagem de programação moderna, orientada a objetos, desenvolvida pela Microsoft como parte da sua plataforma .NET.",
+    "data_criação": "2000",
+    "link": "https://docs.microsoft.com/pt-br/dotnet/csharp/"
+  },
+  {
+    "nome": "Swift",
+    "descrição": "Linguagem de programação poderosa e intuitiva criada pela Apple para desenvolvimento de apps para iOS, Mac, Apple TV e Apple Watch.",
+    "data_criação": "2014",
+    "link": "https://developer.apple.com/swift/documentation/"
+  },
+  {
+    "nome": "Kotlin",
+    "descrição": "Linguagem de programação moderna que torna os desenvolvedores mais felizes e produtivos. É a linguagem oficial para desenvolvimento Android desde 2017.",
+    "data_criação": "2011",
+    "link": "https://kotlinlang.org/docs/home.html"
+  },
+  {
+    "nome": "Go",
+    "descrição": "Linguagem de programação de código aberto criada pelo Google para construir software simples, confiável e eficiente.",
+    "data_criação": "2009",
+    "link": "https://go.dev/doc/"
+  },
+  {
+    "nome": "Rust",
+    "descrição": "Linguagem de programação que capacita todos a construir software confiável e eficiente.",
+    "data_criação": "2010",
+    "link": "https://www.rust-lang.org/learn"
+  },
+  {
+    "nome": "TypeScript",
+    "descrição": "Superconjunto de JavaScript que adiciona tipagem estática opcional à linguagem.",
+    "data_criação": "2012",
+    "link": "https://www.typescriptlang.org/docs/"
+  },
+  {
+    "nome": "PHP",
+    "descrição": "Linguagem de script do lado do servidor popular para desenvolvimento web.",
+    "data_criação": "1994",
+    "link": "https://www.php.net/manual/pt_BR/"
+  },
+  {
+    "nome": "Scala",
+    "descrição": "Linguagem de programação que combina programação orientada a objetos e funcional em um pacote conciso e de alto nível.",
+    "data_criação": "2004",
+    "link": "https://docs.scala-lang.org/"
+  },
+  {
+    "nome": "Haskell",
+    "descrição": "Linguagem de programação puramente funcional, de propósito geral.",
+    "data_criação": "1990",
+    "link": "https://www.haskell.org/documentation/"
+  },
+  {
+    "nome": "Lua",
+    "descrição": "Linguagem de script poderosa, eficiente, leve e embutível.",
+    "data_criação": "1993",
+    "link": "https://www.lua.org/docs.html"
+  },
+  {
+    "nome": "Perl",
+    "descrição": "Família de linguagens de programação de alto nível, interpretadas e dinâmicas.",
+    "data_criação": "1987",
+    "link": "https://www.perl.org/docs.html"
+  },
+  {
+    "nome": "R",
+    "descrição": "Linguagem de programação e ambiente de software livre para computação estatística e gráficos.",
+    "data_criação": "1993",
+    "link": "https://www.r-project.org/other-docs.html"
+  },
+  {
+    "nome": "MATLAB",
+    "descrição": "Linguagem de programação de alto nível e ambiente interativo para computação numérica, visualização e programação.",
+    "data_criação": "1984",
+    "link": "https://www.mathworks.com/help/matlab/"
+  },
+  {
+    "nome": "Objective-C",
+    "descrição": "Linguagem de programação orientada a objetos de propósito geral que adiciona mensagens no estilo Smalltalk à linguagem de programação C.",
+    "data_criação": "1984",
+    "link": "https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/ProgrammingWithObjectiveC/Introduction/Introduction.html"
+  },
+  {
+    "nome": "Dart",
+    "descrição": "Linguagem de programação otimizada para clientes para criar aplicativos rápidos em qualquer plataforma.",
+    "data_criação": "2011",
+    "link": "https://dart.dev/guides"
+  },
+  {
+    "nome": "Elixir",
+    "descrição": "Linguagem de programação dinâmica e funcional projetada para construir aplicações escaláveis e de fácil manutenção.",
+    "data_criação": "2012",
+    "link": "https://elixir-lang.org/getting-started/introduction.html"
+  },
+  {
+    "nome": "Clojure",
+    "descrição": "Dialeto moderno e dinâmico da linguagem de programação Lisp na plataforma Java.",
+    "data_criação": "2007",
+    "link": "https://clojure.org/guides/getting_started"
+  },
+  {
+    "nome": "F#",
+    "descrição": "Linguagem de programação funcional, de código aberto e multiplataforma que facilita a escrita de código sucinto, robusto e de alto desempenho.",
+    "data_criação": "2005",
+    "link": "https://fsharp.org/docs/"
+  },
+  {
+    "nome": "Groovy",
+    "descrição": "Linguagem poderosa, opcionalmente tipada e dinâmica, com recursos de compilação estática e verificação de tipo estático, para a plataforma Java.",
+    "data_criação": "2003",
+    "link": "http://groovy-lang.org/documentation.html"
+  },
+  {
+    "nome": "Shell",
+    "descrição": "Linguagem de script usada para controlar a execução de comandos em sistemas operacionais baseados em Unix.",
+    "data_criação": "1960",
+    "link": "https://www.gnu.org/software/bash/manual/"
+  },
+  {
+    "nome": "React",
+    "descrição": "Biblioteca JavaScript declarativa e eficiente para construir interfaces de usuário baseadas em componentes.",
+    "data_criação": "2013",
+    "link": "https://reactjs.org/",
+    "tags": [
+      "frontend",
+      "biblioteca",
+      "UI",
+      "web"
+    ]
+  },
+  {
+    "nome": "Angular",
+    "descrição": "Plataforma e framework completo para desenvolvimento de aplicações web single-page (SPAs).",
+    "data_criação": "2010",
+    "link": "https://angular.io/",
+    "tags": [
+      "frontend",
+      "framework",
+      "SPA",
+      "web"
+    ]
+  },
+  {
+    "nome": "Vue.js",
+    "descrição": "Framework progressivo para a construção de interfaces de usuário, focado em reatividade e facilidade de integração.",
+    "data_criação": "2014",
+    "link": "https://vuejs.org/",
+    "tags": [
+      "frontend",
+      "framework",
+      "reatividade",
+      "web"
+    ]
+  },
+  {
+    "nome": "Node.js",
+    "descrição": "Ambiente de execução que permite executar código JavaScript fora do navegador, tipicamente no lado do servidor.",
+    "data_criação": "2009",
+    "link": "https://nodejs.org/",
+    "tags": [
+      "runtime",
+      "backend",
+      "assíncrono",
+      "servidor"
+    ]
+  },
+  {
+    "nome": "PostgreSQL",
+    "descrição": "Sistema gerenciador de banco de dados objeto-relacional (ORDBMS) de código aberto, conhecido por sua robustez.",
+    "data_criação": "1996",
+    "link": "https://www.postgresql.org/",
+    "tags": [
+      "banco de dados",
+      "relacional",
+      "SQL",
+      "open-source"
+    ]
+  },
+  {
+    "nome": "MongoDB",
+    "descrição": "Banco de dados NoSQL baseado em documentos, oferecendo alta escalabilidade e flexibilidade de esquema.",
+    "data_criação": "2009",
+    "link": "https://www.mongodb.com/",
+    "tags": [
+      "banco de dados",
+      "NoSQL",
+      "documentos",
+      "escalabilidade"
+    ]
+  },
+  {
+    "nome": "Docker",
+    "descrição": "Plataforma para desenvolver, empacotar e executar aplicações em contêineres leves e portáteis.",
+    "data_criação": "2013",
+    "link": "https://www.docker.com/",
+    "tags": [
+      "virtualização",
+      "contêiner",
+      "devops",
+      "ferramenta"
+    ]
+  },
+  {
+    "nome": "Kubernetes (K8s)",
+    "descrição": "Sistema open-source para automatizar a implantação, escalonamento e gerenciamento de aplicações em contêineres.",
+    "data_criação": "2014",
+    "link": "https://kubernetes.io/",
+    "tags": [
+      "orquestração",
+      "devops",
+      "cloud",
+      "contêiner"
+    ]
+  },
+  {
+    "nome": "Terraform",
+    "descrição": "Ferramenta de Infraestrutura como Código (IaC) que permite provisionar e gerenciar recursos de infraestrutura de forma declarativa.",
+    "data_criação": "2014",
+    "link": "https://www.terraform.io/",
+    "tags": [
+      "IaC",
+      "devops",
+      "provisionamento",
+      "cloud"
+    ]
+  },
+  {
+    "nome": "AWS Lambda",
+    "descrição": "Serviço de computação serverless que executa código em resposta a eventos sem a necessidade de provisionar ou gerenciar servidores.",
+    "data_criação": "2014",
+    "link": "https://aws.amazon.com/lambda/",
+    "tags": [
+      "serverless",
+      "cloud",
+      "computação",
+      "aws"
+    ]
+  },
+  {
+    "nome": "GraphQL",
+    "descrição": "Linguagem de consulta e tempo de execução do lado do servidor para APIs, permitindo o fetch eficiente de dados.",
+    "data_criação": "2015",
+    "link": "https://graphql.org/",
+    "tags": [
+      "API",
+      "protocolo",
+      "dados",
+      "backend"
+    ]
+  },
+  {
+    "nome": "Apache Kafka",
+    "descrição": "Plataforma de streaming de eventos distribuída, usada para construir pipelines de dados em tempo real e aplicações de streaming.",
+    "data_criação": "2011",
+    "link": "https://kafka.apache.org/",
+    "tags": [
+      "streaming",
+      "mensagem",
+      "big-data",
+      "infraestrutura"
+    ]
+  },
+  {
+    "nome": "Redis",
+    "descrição": "Armazenamento de estrutura de dados em memória, usado como cache, banco de dados e broker de mensagens de alta velocidade.",
+    "data_criação": "2009",
+    "link": "https://redis.io/",
+    "tags": [
+      "cache",
+      "banco de dados",
+      "NoSQL",
+      "memória"
+    ]
+  },
+  {
+    "nome": "Git",
+    "descrição": "Sistema de controle de versão distribuído, essencial para o desenvolvimento colaborativo de software.",
+    "data_criação": "2005",
+    "link": "https://git-scm.com/",
+    "tags": [
+      "controle de versão",
+      "ferramenta",
+      "colaboração",
+      "VCS"
+    ]
+  },
+  {
+    "nome": "Jenkins",
+    "descrição": "Servidor de automação open-source amplamente usado para implementar pipelines de Integração Contínua e Entrega Contínua (CI/CD).",
+    "data_criação": "2011",
+    "link": "https://www.jenkins.io/",
+    "tags": [
+      "CI/CD",
+      "automação",
+      "devops",
+      "servidor"
+    ]
+  },
+  {
+    "nome": "Ansible",
+    "descrição": "Motor de automação open-source para gerenciamento de configuração, implantação de aplicativos e orquestração.",
+    "data_criação": "2012",
+    "link": "https://www.ansible.com/",
+    "tags": [
+      "automação",
+      "configuração",
+      "devops",
+      "IaC"
+    ]
+  },
+  {
+    "nome": "Spring Boot",
+    "descrição": "Framework que simplifica a criação de aplicações standalone, prontas para produção, baseadas no ecossistema Spring.",
+    "data_criação": "2014",
+    "link": "https://spring.io/projects/spring-boot",
+    "tags": [
+      "framework",
+      "backend",
+      "microsserviços",
+      "web"
+    ]
+  },
+  {
+    "nome": "Svelte",
+    "descrição": "Compilador que transforma componentes declarativos em código DOM eficiente, sem a necessidade de um framework pesado em runtime.",
+    "data_criação": "2016",
+    "link": "https://svelte.dev/",
+    "tags": [
+      "frontend",
+      "compilador",
+      "framework",
+      "web"
+    ]
+  },
+  {
+    "nome": "Sass",
+    "descrição": "Pré-processador de CSS que adiciona recursos poderosos como variáveis, aninhamento e funções para criação de estilos.",
+    "data_criação": "2006",
+    "link": "https://sass-lang.com/",
+    "tags": [
+      "CSS",
+      "pré-processador",
+      "frontend",
+      "estilo"
+    ]
+  },
+  {
+    "nome": "WebAssembly (Wasm)",
+    "descrição": "Formato de instrução binário para uma máquina virtual baseada em pilha, desenhado para execução de código de alta performance na web.",
+    "data_criação": "2017",
+    "link": "https://webassembly.org/",
+    "tags": [
+      "web",
+      "performance",
+      "binário",
+      "VM"
+    ]
+  },
+  {
+    "nome": "RabbitMQ",
+    "descrição": "Um dos brokers de mensagens mais populares, implementando o AMQP e usado para sistemas distribuídos assíncronos.",
+    "data_criação": "2007",
+    "link": "https://www.rabbitmq.com/",
+    "tags": [
+      "broker",
+      "mensagem",
+      "assíncrono",
+      "infraestrutura"
+    ]
+  },
+  {
+    "nome": "MariaDB",
+    "descrição": "Banco de dados relacional, um fork de código aberto do MySQL, mantido pela comunidade.",
+    "data_criação": "2009",
+    "link": "https://mariadb.org/",
+    "tags": [
+      "banco de dados",
+      "relacional",
+      "SQL",
+      "open-source"
+    ]
+  },
+  {
+    "nome": "Selenium",
+    "descrição": "Conjunto de ferramentas de software para automatizar navegadores da web, usado amplamente para testes funcionais.",
+    "data_criação": "2004",
+    "link": "https://www.selenium.dev/",
+    "tags": [
+      "teste",
+      "automação",
+      "QA",
+      "ferramenta"
+    ]
+  },
+  {
+    "nome": "Jira",
+    "descrição": "Ferramenta de rastreamento de issues e gerenciamento de projetos usada por equipes ágeis (Scrum e Kanban).",
+    "data_criação": "2002",
+    "link": "https://www.atlassian.com/software/jira",
+    "tags": [
+      "gerenciamento",
+      "metodologia",
+      "ferramenta",
+      "ágil"
+    ]
+  },
+  {
+    "nome": "GCP (Google Cloud Platform)",
+    "descrição": "Conjunto de serviços de computação em nuvem oferecidos pelo Google, incluindo IaaS, PaaS e Serverless.",
+    "data_criação": "2008",
+    "link": "https://cloud.google.com/",
+    "tags": [
+      "cloud",
+      "plataforma",
+      "serviços",
+      "infraestrutura"
+    ]
+  }
+]
